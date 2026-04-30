@@ -260,7 +260,7 @@ public class BankApp {
 
         while (true) {
 
-            System.out.println("\n===== BANK SYSTEM =====");
+            System.out.println("\n===== BANKING APPLICATION =====");
             System.out.println("1.Create Account");
             System.out.println("2.Login");
             System.out.println("3.Exit");
