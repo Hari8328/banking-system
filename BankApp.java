@@ -232,6 +232,10 @@ class UserDAOImpl implements UserDAO {
 
     /* ----- CHANGE PIN ----- */
     public void changePin(int accNo, String newPin) {
+	if (newPin.length() < 4) {
+    System.out.println("❌ PIN must be at least 4 digits");
+    return;
+}
 
         try (Connection con = DBUtil.getConnection();
              PreparedStatement ps =
