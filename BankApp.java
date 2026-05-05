@@ -264,7 +264,7 @@ public class BankApp {
 
         while (true) {
 
-     System.out.println("\n===== MASTER BANK =====");
+     System.out.println("\n===== MASTER VERSION =====");
             System.out.println("1.Create Account");
             System.out.println("2.Login");
             System.out.println("3.Exit");
