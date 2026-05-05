@@ -264,7 +264,11 @@ public class BankApp {
 
         while (true) {
 
+<<<<<<< HEAD
      System.out.println("\n===== MASTER VERSION =====");
+=======
+     System.out.println("\n===== HARI BANK =====");
+>>>>>>> conflict-test
             System.out.println("1.Create Account");
             System.out.println("2.Login");
             System.out.println("3.Exit");
